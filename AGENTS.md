@@ -13,7 +13,7 @@ alta (Font-Romeu, 1.760 m). Tot el text del lloc és en català.
 | [principles.md](principles.md) | Les regles que ha de complir qualsevol canvi |
 | [architecture.md](architecture.md) | Com està fet: mòduls, pipeline de dades, el tall de la vall, build i desplegament |
 | [decisions.md](decisions.md) | Índex dels ADR de `docs/adr/`: per què es va triar cada cosa |
-| [tasks.md](tasks.md) | La feina oberta i el registre datat del que s'ha fet |
+| [Issues](https://github.com/pearpages/cerdanya/issues) | La feina oberta, també al tauler [Backlog](https://github.com/users/pearpages/projects/3). Els issues tancats i git són el registre del que s'ha fet |
 | [security.md](security.md) | Superfície, secrets, dependències i com avisar d'una vulnerabilitat |
 | [LICENSE](LICENSE) | MIT per al codi; els textos de les fitxes, reservats. Fotos i mapes, amb la llicència de cadascun |
 
@@ -23,8 +23,9 @@ alta (Font-Romeu, 1.760 m). Tot el text del lloc és en català.
 
 1. **Llegeix `principles.md` abans de tocar codi o documents.** Si un canvi en trencaria
    una, atura't i pregunta; no la sorteges.
-2. **Cada canvi actualitza `tasks.md`**: marca o afegeix elements a Open, i una línia datada
-   al capdamunt de Done.
+2. **La feina es porta a GitHub Issues**, no en un fitxer. Feina nova → `gh issue create` amb
+   etiquetes `type:*`, `priority:*` i `area:*`. Feina acabada → es tanca l'issue des del commit
+   o la PR (`Fixes #N`).
 3. **Un canvi d'estructura o de comportament actualitza `architecture.md` al mateix
    commit**, i el README si es veu des de fora.
 4. **Una tria entre alternatives de debò** (dependència, convenció, forma d'una dada,

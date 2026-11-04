@@ -19,6 +19,7 @@ diuen **Proposed** s'han reconstruït de la història del projecte i esperen con
 | [0006](docs/adr/0006-credit-autoria-paquet.md) | El crèdit d'autoria del peu surt de @pearpages/credit | Proposed | 2026-09-09 |
 | [0007](docs/adr/0007-analitica-footfall.md) | Analítica amb footfall, sense galetes | Proposed | 2026-09-25 |
 | [0008](docs/adr/0008-carenes-retallades.md) | Les carenes del tall es retallen dins del marc | Proposed | 2026-08-10 |
+| [0009](docs/adr/0009-work-in-github-issues.md) | La feina es porta a GitHub Issues, no a `tasks.md` | Accepted | 2026-11-04 |
 
 ## Format
 

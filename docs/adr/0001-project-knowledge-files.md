@@ -1,7 +1,7 @@
 # 0001. El coneixement del projecte viu a principles, architecture, decisions, tasks i security
 
 - **Data:** 2026-09-25
-- **Status:** Accepted
+- **Status:** Accepted; la part de `tasks.md` la substitueix el 0009
 
 ## Context
 

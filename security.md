@@ -62,6 +62,6 @@ durant el build.
 - `npm audit` (2026-09-25) dona 5 vulnerabilitats a dependències de producció: `astro`
   ≤ 7.2.7 (crítica), `sharp` < 0.35.4, `svgo` 4.0.0–4.0.2 i `js-yaml` 4.0.0–4.3.1 (altes), i
   `devalue` < 5.9.1 (moderada). Com que el lloc és estàtic, afecten sobretot el build i els
-  scripts locals, no el que es publica; queden pendents d'actualitzar a tasks.md.
+  scripts locals, no el que es publica; queden pendents d'actualitzar (hi ha un issue obert).
 - Les accions de CI fixades per etiqueta i no per SHA: acceptat mentre siguin accions
   oficials d'`actions/`.

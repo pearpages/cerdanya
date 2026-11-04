@@ -3,7 +3,7 @@
 Com està fet Cota de tast. Explica *com* funciona; les regles que se'n desprenen són a
 [principles.md](principles.md), el perquè de cada tria a [decisions.md](decisions.md), la
 superfície de seguretat a [security.md](security.md) i la feina oberta a
-[tasks.md](tasks.md). Quan el codi i aquest fitxer no quadren, el codi mana i aquest fitxer
+[GitHub Issues](https://github.com/pearpages/cerdanya/issues). Quan el codi i aquest fitxer no quadren, el codi mana i aquest fitxer
 té un bug.
 
 ## Forma
@@ -118,7 +118,7 @@ receptari de casa i dos d'alta cuina—, cadascuna cap a `/restaurants/?plat=<sl
 filtre del client compara identificadors, no text, i només ensenya el nom d'un slug conegut.
 Les fotos són **còpies** a `src/assets/restaurants/_dishes/` (sis de cases de la guia, dues
 de Commons) perquè tornar a baixar una galeria en canvia la numeració. Falten el tiró amb
-naps i el menú de degustació (vegeu tasks.md).
+naps i el menú de degustació (vegeu els issues).
 
 ## Fitxes: imatges, mapes, textos
 

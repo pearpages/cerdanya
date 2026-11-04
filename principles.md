@@ -26,7 +26,7 @@ de la targeta i el del directori surten del mateix `dishKeysOf()` i no poden div
 **P3. Tot el text del lloc és en català.**
 *Per què:* és una guia escrita per a qui la llegeix en català, dels dos costats de la
 frontera. *Comprovació:* revisió. (El rètol del crèdit del peu és l'excepció coneguda i
-viu a tasks.md.)
+té un issue obert.)
 
 ## Veritat del que es publica
 
@@ -100,7 +100,7 @@ API externes (OSM, Nominatim, OpenTopoData, Commons) es consulten a mà i amb me
 ## Procés
 
 **P15. Cada coneixement viu al seu fitxer.** Com es treballa → `AGENTS.md`; regles → aquí;
-com està fet → `architecture.md`; per què → un ADR; feina → `tasks.md`; risc →
+com està fet → `architecture.md`; per què → un ADR; feina → GitHub Issues; risc →
 `security.md`.
 *Per què:* un diari de sessions al fitxer de l'agent amaga les decisions a qui vingui
 després. [ADR-0001](docs/adr/0001-project-knowledge-files.md)
